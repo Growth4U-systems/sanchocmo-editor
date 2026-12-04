@@ -1,0 +1,181 @@
+{
+  "$schema": "aieditor-element-pack-v2",
+  "description": "Preset reutilizable de un bloque AIEditor",
+  "required": [
+    "name",
+    "icon",
+    "clipType",
+    "props",
+    "durationSec"
+  ],
+  "properties": {
+    "version": {
+      "type": "number",
+      "const": 2
+    },
+    "id": {
+      "type": "string",
+      "description": "ID único; se genera si falta"
+    },
+    "name": {
+      "type": "string",
+      "description": "Nombre visible en el panel"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Emoji del elemento"
+    },
+    "clipType": {
+      "type": "string",
+      "enum": [
+        "video",
+        "intro",
+        "outro",
+        "text",
+        "lowerthird",
+        "overlay",
+        "wordcaptions",
+        "watermark",
+        "countup",
+        "typewriter",
+        "transition",
+        "audio",
+        "imageoverlay",
+        "colorbg",
+        "custom",
+        "textbox",
+        "shape",
+        "sticker",
+        "statbar",
+        "cta",
+        "countdown",
+        "quote",
+        "bulletlist",
+        "steps",
+        "badge",
+        "compare",
+        "pricing",
+        "iconrow",
+        "profile",
+        "barchart",
+        "linechart",
+        "piechart",
+        "donutchart",
+        "areachart",
+        "circularprogress",
+        "progressbars",
+        "noisefx",
+        "filmburn",
+        "vignette",
+        "spotlight",
+        "starfield",
+        "poptext",
+        "bouncetext",
+        "glitchtext",
+        "texthighlight",
+        "logoreveal",
+        "chaptertitle",
+        "alert",
+        "milestones",
+        "modulecard",
+        "freeblock"
+      ]
+    },
+    "props": {
+      "type": "object",
+      "description": "Propiedades del bloque — ver clip-types.json"
+    },
+    "transform": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "number",
+          "description": "% centro horizontal 0-100"
+        },
+        "y": {
+          "type": "number",
+          "description": "% centro vertical 0-100"
+        },
+        "w": {
+          "type": "number",
+          "description": "% ancho canvas"
+        },
+        "h": {
+          "type": "number",
+          "description": "% alto canvas"
+        },
+        "rotation": {
+          "type": "number"
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "lockAspect": {
+          "type": "boolean"
+        }
+      }
+    },
+    "durationSec": {
+      "type": "number",
+      "minimum": 1
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "system",
+        "user"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "description": {
+      "type": "string"
+    },
+    "hiddenFields": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Keys de props a ocultar en inspector"
+    }
+  },
+  "example": {
+    "version": 2,
+    "name": "Badge curso premium",
+    "icon": "⭐",
+    "clipType": "badge",
+    "durationSec": 3,
+    "description": "Etiqueta dorada para cursos premium",
+    "tags": [
+      "premium",
+      "curso"
+    ],
+    "props": {
+      "texto": "PREMIUM",
+      "emoji": "⭐",
+      "estilo": "solid",
+      "colorFondo": "#FFD700",
+      "colorTexto": "#0F172A",
+      "posicion": "top"
+    },
+    "transform": {
+      "x": 50,
+      "y": 12,
+      "w": 35,
+      "h": 10,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "hiddenFields": [
+      "posicion",
+      "tamano"
+    ]
+  }
+}

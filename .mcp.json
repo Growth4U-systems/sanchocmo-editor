@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aieditor": {
+      "command": "npm",
+      "args": ["--prefix", "editor", "run", "mcp"]
+    }
+  }
+}

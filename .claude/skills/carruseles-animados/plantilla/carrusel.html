@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo carrusel</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@500;700;900&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500;700&display=swap">
+<style>
+/* 1 · MARCA: lo único que cambia de una marca a otra */
+:root{
+  --fondo:#ffffff; --tinta:#1b2540; --tinta-suave:#5a6380;
+  --m1:#1f8fe0; --m2:#19c3c8; --acento:#ffb020; --suave-1:#d6ecff; --suave-2:#d4f7f5;
+  --f-golpe:Anton,Impact,sans-serif;            /* titular condensado en MAYÚSCULAS */
+  --f-titular:Inter,system-ui,sans-serif;        /* frase de entrada, 900 */
+  --f-acento:"Instrument Serif",Georgia,serif;   /* una palabra en cursiva, como mucho */
+  --f-cuerpo:Inter,system-ui,sans-serif;
+  --f-mono:"JetBrains Mono",monospace;           /* etiquetas, numeración */
+  --ease-out:cubic-bezier(.16,1,.3,1); --ease-pop:cubic-bezier(.34,1.56,.64,1);
+}
+/* 2 · LIENZO Y VISOR */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#e9ebf2;overflow:hidden;font-family:var(--f-cuerpo);color:var(--tinta)}
+#stage{position:absolute;left:50%;top:50%;width:1080px;height:1350px;transform-origin:center}
+.slide{position:absolute;inset:0;display:none;overflow:hidden;background:var(--fondo);color:var(--tinta)}
+.slide.on{display:block}
+.abs{position:absolute}
+.top,.bot{position:absolute;left:96px;right:96px;display:flex;justify-content:space-between;align-items:center;font-family:var(--f-mono);font-size:22px;letter-spacing:.1em;text-transform:uppercase;color:var(--tinta-suave);z-index:5}
+.top{top:64px}.bot{bottom:58px}
+.logo{height:52px;display:block}
+.barra{position:absolute;left:0;bottom:0;height:10px;background:var(--m1);width:var(--from,0%);animation:progreso 1.2s var(--ease-out) .2s forwards;z-index:6}
+@keyframes progreso{to{width:var(--to,10%)}}
+#nav{position:fixed;right:16px;bottom:14px;display:flex;gap:8px;align-items:center;font:500 14px var(--f-mono);z-index:10}
+#nav button{all:unset;cursor:pointer;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+/* 3 · TIPOGRAFÍA */
+.G{font-family:var(--f-golpe);text-transform:uppercase;line-height:.95;white-space:nowrap}
+.T{font-family:var(--f-titular);font-weight:900;line-height:1.05}
+.S{font-family:var(--f-acento);font-style:italic;line-height:1}
+.M{font-family:var(--f-mono);letter-spacing:.1em;text-transform:uppercase}
+.cuerpo{font-size:38px;font-weight:500;line-height:1.3;color:var(--tinta-suave)}
+.grad{background:linear-gradient(90deg,var(--m1),var(--m2));-webkit-background-clip:text;background-clip:text;color:transparent}
+/* 4 · FONDOS */
+.mancha{position:absolute;border-radius:50%;filter:blur(90px);opacity:.6;animation:respira 7s ease-in-out infinite alternate}
+@keyframes respira{to{transform:translate(40px,-30px) scale(1.1)}}
+.noche{--fondo:#0b0d14;--tinta:#fff;--tinta-suave:#9aa3b8}
+.grano{position:absolute;inset:-50px;z-index:8;pointer-events:none;opacity:.14;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E");animation:grano .4s steps(2) infinite}
+@keyframes grano{50%{transform:translate(-20px,14px)}100%{transform:translate(12px,-18px)}}
+.foco{position:absolute;top:-200px;width:340px;height:1500px;transform-origin:50% 0;background:linear-gradient(180deg,color-mix(in srgb,var(--c,#fff) 40%,transparent),transparent 75%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);filter:blur(10px);mix-blend-mode:screen;animation:barre 4s ease-in-out infinite alternate}
+@keyframes barre{from{transform:rotate(var(--a1,-12deg))}to{transform:rotate(var(--a2,10deg))}}
+.losa{position:absolute;left:-60px;right:-60px;background:var(--m1);transform:rotate(var(--r,-5deg)) scaleX(0);transform-origin:left;animation:losa .7s var(--ease-out) var(--t,0s) forwards}
+@keyframes losa{to{transform:rotate(var(--r,-5deg)) scaleX(1)}}
+/* 5 · MOTORES DE ANIMACIÓN (--t retardo, --d duración) */
+.w{display:block;opacity:0;transform:translateY(50px);animation:sube .8s var(--ease-out) var(--t,0s) forwards}
+.wi{display:inline-block;opacity:0;transform:translateY(50px);animation:sube .8s var(--ease-out) var(--t,0s) forwards}
+@keyframes sube{to{opacity:1;transform:none}}
+.entra{opacity:0;transform:translateY(40px) scale(.96);animation:entra .8s var(--ease-out) var(--t,0s) forwards}
+@keyframes entra{to{opacity:1;transform:none}}
+.draw{fill:none;stroke:var(--tinta);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:dibuja var(--d,1s) var(--ease-out) var(--t,0s) forwards}
+@keyframes dibuja{to{stroke-dashoffset:0}}
+.fill{opacity:0;animation:aparece .5s ease var(--t,0s) forwards}
+@keyframes aparece{to{opacity:1}}
+.sale{animation:sale .3s ease var(--t,0s) forwards}
+@keyframes sale{to{opacity:0}}
+.pop{transform-box:fill-box;transform-origin:center;transform:scale(0);animation:pop .6s var(--ease-pop) var(--t,0s) forwards}
+@keyframes pop{to{transform:scale(1)}}
+.estampa{opacity:0;animation:estampa .5s cubic-bezier(.2,1.6,.4,1) var(--t,0s) forwards}
+@keyframes estampa{0%{opacity:0;transform:rotate(var(--r,-6deg)) scale(2.2)}100%{opacity:1;transform:rotate(var(--r,-6deg))}}
+.flota{animation:flota 3s ease-in-out var(--t,0s) infinite alternate}
+@keyframes flota{to{transform:translateY(-14px)}}
+.gira{transform-box:fill-box;transform-origin:center;animation:gira 5s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.late{animation:late 1.2s ease-in-out infinite}
+@keyframes late{0%,100%{transform:scale(1)}20%{transform:scale(1.15)}}
+.eco{position:relative;display:block}
+.eco i{position:absolute;left:0;top:0;font-style:normal;color:transparent;-webkit-text-stroke:3px var(--c,var(--m1));opacity:0;animation:eco .7s var(--ease-out) var(--t,0s) forwards}
+@keyframes eco{to{opacity:var(--o,1);transform:translateY(var(--y,30px))}}
+.llena{width:0;animation:llena var(--d,2s) var(--ease-out) var(--t,0s) forwards}
+@keyframes llena{to{width:var(--a,100%)}}
+.eq{display:flex;gap:8px;align-items:flex-end;height:90px}
+.eq b{width:16px;background:var(--m1);border-radius:3px;height:20%;animation:eq var(--v,.5s) ease-in-out infinite alternate;animation-delay:calc(var(--k,0) * -.13s)}
+@keyframes eq{from{height:12%}to{height:100%}}
+@property --n{syntax:'<integer>';inherits:false;initial-value:0}
+.cuenta{counter-reset:n var(--n);animation:cuenta 2.2s var(--ease-out) var(--t,0s) forwards}
+.cuenta::after{content:counter(n)}
+@keyframes cuenta{to{--n:var(--fin)}}
+.teclea{display:inline-block;vertical-align:bottom;overflow:hidden;white-space:nowrap;max-width:0;animation:teclea var(--d,1s) steps(var(--n,20)) var(--t,0s) forwards}
+@keyframes teclea{to{max-width:var(--w,600px)}}
+.cursor{position:absolute;left:0;top:0;z-index:9;transform:translate(var(--x0),var(--y0));animation:tramoA .7s cubic-bezier(.4,0,.2,1) var(--ta,1s) both,tramoB .7s cubic-bezier(.4,0,.2,1) var(--tb,9s) forwards}
+@keyframes tramoA{from{transform:translate(var(--x0),var(--y0))}to{transform:translate(var(--x1),var(--y1))}}
+@keyframes tramoB{from{transform:translate(var(--x1),var(--y1))}to{transform:translate(var(--x2),var(--y2))}}
+.clic{position:absolute;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:color-mix(in srgb,var(--m1) 55%,transparent);opacity:0;animation:clic .5s ease-out var(--t,0s) forwards}
+@keyframes clic{0%{opacity:.9;transform:scale(.2)}100%{opacity:0;transform:scale(1.6)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important}}
+/* 6 · COMPONENTES */
+.card{background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border:2px solid var(--suave-1);border-radius:36px;padding:30px 36px;box-shadow:0 20px 50px rgba(0,0,0,.06)}
+.noche .card{background:#151927;border-color:#262c3f}
+.pill{display:inline-flex;align-items:center;gap:12px;padding:14px 28px;border-radius:999px;font-family:var(--f-mono);font-weight:700;font-size:24px;letter-spacing:.08em;text-transform:uppercase}
+.ventana{position:absolute;background:#fff;border:2px solid var(--suave-1);border-radius:26px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.12)}
+.ventana .nav{height:50px;background:#f2f4f8;display:flex;align-items:center;gap:9px;padding:0 20px}
+.ventana .nav i{width:13px;height:13px;border-radius:50%;background:#cfd4df}
+.ventana .nav span{margin-left:14px;padding:5px 16px;border-radius:999px;background:#fff;font:500 16px var(--f-mono);color:var(--tinta-suave)}
+</style>
+</head>
+<body>
+<div id="stage">
+
+<!-- PORTADA: gancho -->
+<section class="slide">
+  <div class="mancha" style="width:760px;height:620px;right:-260px;top:-200px;background:var(--suave-1)"></div>
+  <div class="mancha" style="width:600px;height:520px;left:-260px;bottom:-200px;background:var(--suave-2);animation-delay:-3s"></div>
+  <div class="top"><span class="T" style="font-size:40px;letter-spacing:-1px;text-transform:none;color:var(--tinta)">Tu<span class="grad">marca</span></span><span>Guía · IA</span></div>
+  <div class="abs" style="left:96px;top:200px;right:96px">
+    <div class="pill entra" style="--t:.1s;background:var(--suave-1);color:var(--tinta)">● Guía rápida</div>
+    <span class="w T" style="--t:.3s;font-size:72px;margin-top:40px">Tu funnel pierde</span>
+    <span class="w G" style="--t:.5s;font-size:230px">el 80 %</span>
+    <span class="w S grad" style="--t:.75s;font-size:120px">de los leads</span>
+  </div>
+  <svg class="abs" style="left:96px;top:820px" width="888" height="360" viewBox="0 0 888 360">
+    <path class="draw" pathLength="1" style="--t:1s;--d:.8s" d="M40 30h808l-140 150H180z"/>
+    <path class="fill" style="--t:1.7s" d="M40 30h808l-140 150H180z" fill="var(--suave-1)"/>
+    <path class="draw" pathLength="1" style="--t:1.4s;--d:.6s" d="M180 180h528l-120 130H300z"/>
+    <circle class="pop" style="--t:2s" cx="444" cy="100" r="26" fill="var(--m1)"/>
+    <circle class="pop" style="--t:2.2s" cx="444" cy="245" r="20" fill="var(--m2)"/>
+    <path class="draw" pathLength="1" style="--t:2.4s;--d:.5s;stroke:#e5484d" d="M760 220c60 30 80 80 60 130"/>
+  </svg>
+  <div class="bot"><span>01 / 03</span><span>Desliza →</span></div>
+  <div class="barra" style="--to:33%"></div>
+</section>
+
+<!-- DEMO EN INTERFAZ -->
+<section class="slide noche">
+  <div class="foco" style="left:600px;--c:var(--m1)"></div>
+  <div class="top"><span>Paso 1</span><span>02 / 03</span></div>
+  <div class="abs" style="left:96px;top:180px">
+    <span class="w T" style="--t:.2s;font-size:66px">Escribe</span>
+    <span class="w G grad" style="--t:.4s;font-size:200px">el prompt</span>
+  </div>
+  <div class="ventana entra" style="--t:.8s;left:96px;right:96px;top:560px;height:560px">
+    <div class="nav"><i></i><i></i><i></i><span>app.ejemplo.com</span></div>
+    <div style="padding:40px;color:#1b2540">
+      <div style="font-size:22px;color:#5a6380">¿Qué quieres automatizar?</div>
+      <div style="margin-top:12px;border:2px solid #d6ecff;border-radius:16px;padding:18px;font-size:28px"><span class="teclea" style="--t:1.3s;--d:1.2s;--n:30;--w:600px">Responder leads en 5 minutos</span></div>
+      <span class="pill" style="position:relative;margin-top:30px;background:var(--m1);color:#fff">Crear<span class="clic" style="--t:3.1s;left:50%;top:50%"></span></span>
+    </div>
+    <svg class="cursor" style="--x0:600px;--y0:420px;--x1:150px;--y1:300px;--ta:2.3s" width="40" height="48" viewBox="0 0 70 80"><path d="M10 6l46 30-20 4 12 24-10 5-12-24-16 14z" fill="#fff" stroke="#000" stroke-width="5" stroke-linejoin="round"/></svg>
+  </div>
+  <div class="bot"><span></span><span>Desliza →</span></div>
+  <div class="barra" style="--from:33%;--to:66%"></div>
+  <div class="grano"></div>
+</section>
+
+<!-- CTA -->
+<section class="slide" style="--fondo:var(--tinta);--tinta-suave:#c9d2ea;color:#fff">
+  <div class="losa" style="--t:.1s;top:860px;height:520px;--r:-5deg;background:linear-gradient(90deg,var(--m1),var(--m2))"></div>
+  <div class="top"><span class="T" style="font-size:40px;text-transform:none;color:#fff">Tu<span style="color:var(--m2)">marca</span></span><span>03 / 03</span></div>
+  <div class="abs" style="left:96px;top:220px">
+    <span class="w T" style="--t:.2s;font-size:72px">¿Lo montamos?</span>
+    <span class="eco G" style="font-size:210px;margin-top:16px"><i style="--t:.8s">Comenta</i><i style="--t:.9s;--y:60px;--o:.4">Comenta</i><span class="w" style="--t:.4s;position:relative">Comenta</span></span>
+    <div class="estampa pill" style="--t:1.2s;margin-top:70px;background:var(--acento);color:var(--tinta);font-size:44px">«FUNNEL»</div>
+  </div>
+  <div class="abs w" style="--t:1.5s;left:96px;top:1010px;font-size:40px;font-weight:700;color:var(--tinta)">Y te mando la plantilla.</div>
+  <div class="barra" style="--from:66%;--to:100%;background:var(--acento)"></div>
+</section>
+
+</div>
+<div id="nav"><button id="prev" aria-label="Anterior">←</button><span id="cnt"></span><button id="next" aria-label="Siguiente">→</button></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')],stage=document.getElementById('stage'),cnt=document.getElementById('cnt');let i=0;
+function fit(){const s=Math.min(innerWidth/1080,innerHeight/1350);stage.style.transform=`translate(-50%,-50%) scale(${s})`}
+function show(n){i=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,k)=>s.classList.toggle('on',k===i));cnt.textContent=`${i+1} / ${slides.length}`}
+window.show=show;addEventListener('resize',fit);
+addEventListener('keydown',e=>{if(['ArrowRight',' '].includes(e.key))show(i+1);if(e.key==='ArrowLeft')show(i-1)});
+document.getElementById('next').onclick=()=>show(i+1);document.getElementById('prev').onclick=()=>show(i-1);
+stage.addEventListener('click',e=>show(e.clientX>innerWidth/2?i+1:i-1));
+let x0=null;stage.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+stage.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)show(dx<0?i+1:i-1);x0=null});
+fit();show(0);
+</script>
+</body>
+</html>

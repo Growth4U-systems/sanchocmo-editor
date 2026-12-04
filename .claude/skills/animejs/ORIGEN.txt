@@ -1,0 +1,1 @@
+Fuente: https://github.com/BowTiedSwan/animejs-skills (licencia MIT). Copia de referencia para Anime.js v4: createDrawable (trazos que se dibujan), morphTo (morphing), createMotionPath, timelines.

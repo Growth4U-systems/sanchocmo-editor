@@ -1,0 +1,12 @@
+{
+  "name": "ai-editor-plantillas",
+  "private": true,
+  "description": "Motor para exportar las plantillas HTML animadas (carruseles, presentaciones, infografías) a PNG, MP4, GIF y PDF.",
+  "scripts": {
+    "exportar": "node plantillas/exportar.js",
+    "infografia": "node plantillas/infografia/exportar-infografia.js"
+  },
+  "dependencies": {
+    "playwright": "^1.56.0"
+  }
+}

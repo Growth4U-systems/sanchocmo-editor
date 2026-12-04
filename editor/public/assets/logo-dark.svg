@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" fill="none">
+  <rect x="2" y="2" width="56" height="56" rx="14" fill="#0F172A"/>
+  <path d="M18 42 L30 16 L42 42" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23 33 H37" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="44" cy="18" r="4" fill="#6366F1"/>
+  <text x="70" y="40" font-family="Inter, Figtree, Arial, sans-serif" font-size="30" font-weight="700" fill="#0F172A" letter-spacing="-0.5">AIEditor</text>
+</svg>

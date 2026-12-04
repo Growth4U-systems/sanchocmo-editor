@@ -1,0 +1,7501 @@
+{
+  "version": 1,
+  "fps": 30,
+  "minDurationSec": 1,
+  "brandColors": {
+    "accent": "#22D3EE",
+    "primary": "#6366F1",
+    "teal": "#0F172A",
+    "charcoal": "#1E293B",
+    "cream": "#F8FAFC"
+  },
+  "transformTypes": [
+    "text",
+    "lowerthird",
+    "overlay",
+    "wordcaptions",
+    "imageoverlay",
+    "colorbg",
+    "watermark",
+    "countup",
+    "typewriter",
+    "custom",
+    "textbox",
+    "shape",
+    "sticker",
+    "statbar",
+    "cta",
+    "countdown",
+    "quote",
+    "bulletlist",
+    "steps",
+    "badge",
+    "compare",
+    "pricing",
+    "iconrow",
+    "profile",
+    "barchart",
+    "alert",
+    "milestones",
+    "modulecard",
+    "freeblock",
+    "linechart",
+    "piechart",
+    "donutchart",
+    "areachart",
+    "circularprogress",
+    "progressbars",
+    "noisefx",
+    "filmburn",
+    "vignette",
+    "spotlight",
+    "starfield",
+    "poptext",
+    "bouncetext",
+    "glitchtext",
+    "texthighlight",
+    "logoreveal",
+    "chaptertitle"
+  ],
+  "defaultTransforms": {
+    "text": {
+      "x": 50,
+      "y": 45,
+      "w": 86,
+      "h": 34,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "lowerthird": {
+      "x": 30,
+      "y": 88,
+      "w": 60,
+      "h": 20,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "overlay": {
+      "x": 50,
+      "y": 50,
+      "w": 82,
+      "h": 28,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "wordcaptions": {
+      "x": 50,
+      "y": 72,
+      "w": 84,
+      "h": 16,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "watermark": {
+      "x": 90,
+      "y": 92,
+      "w": 18,
+      "h": 12,
+      "rotation": 0,
+      "opacity": 0.85,
+      "lockAspect": true
+    },
+    "imageoverlay": {
+      "x": 75,
+      "y": 75,
+      "w": 30,
+      "h": 30,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": true
+    },
+    "colorbg": {
+      "x": 50,
+      "y": 50,
+      "w": 100,
+      "h": 100,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "countup": {
+      "x": 50,
+      "y": 50,
+      "w": 55,
+      "h": 40,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "typewriter": {
+      "x": 50,
+      "y": 50,
+      "w": 88,
+      "h": 24,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "custom": {
+      "x": 50,
+      "y": 50,
+      "w": 78,
+      "h": 28,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "textbox": {
+      "x": 50,
+      "y": 50,
+      "w": 80,
+      "h": 30,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "shape": {
+      "x": 50,
+      "y": 50,
+      "w": 55,
+      "h": 45,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "sticker": {
+      "x": 50,
+      "y": 50,
+      "w": 26,
+      "h": 26,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": true
+    },
+    "statbar": {
+      "x": 50,
+      "y": 82,
+      "w": 76,
+      "h": 22,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "cta": {
+      "x": 50,
+      "y": 85,
+      "w": 80,
+      "h": 34,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "countdown": {
+      "x": 50,
+      "y": 50,
+      "w": 40,
+      "h": 40,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": true
+    },
+    "quote": {
+      "x": 50,
+      "y": 50,
+      "w": 82,
+      "h": 34,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "bulletlist": {
+      "x": 50,
+      "y": 50,
+      "w": 80,
+      "h": 70,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "steps": {
+      "x": 50,
+      "y": 50,
+      "w": 80,
+      "h": 70,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "badge": {
+      "x": 50,
+      "y": 12,
+      "w": 46,
+      "h": 15,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "compare": {
+      "x": 50,
+      "y": 50,
+      "w": 84,
+      "h": 38,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "pricing": {
+      "x": 50,
+      "y": 50,
+      "w": 58,
+      "h": 52,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "iconrow": {
+      "x": 50,
+      "y": 50,
+      "w": 84,
+      "h": 32,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "profile": {
+      "x": 50,
+      "y": 50,
+      "w": 74,
+      "h": 38,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "barchart": {
+      "x": 50,
+      "y": 50,
+      "w": 72,
+      "h": 48,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "linechart": {
+      "x": 50,
+      "y": 50,
+      "w": 78,
+      "h": 50,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "piechart": {
+      "x": 50,
+      "y": 50,
+      "w": 62,
+      "h": 58,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "donutchart": {
+      "x": 50,
+      "y": 50,
+      "w": 55,
+      "h": 55,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": true
+    },
+    "areachart": {
+      "x": 50,
+      "y": 50,
+      "w": 78,
+      "h": 50,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "circularprogress": {
+      "x": 50,
+      "y": 50,
+      "w": 42,
+      "h": 48,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": true
+    },
+    "progressbars": {
+      "x": 50,
+      "y": 50,
+      "w": 72,
+      "h": 55,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "noisefx": {
+      "x": 50,
+      "y": 50,
+      "w": 100,
+      "h": 100,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "filmburn": {
+      "x": 50,
+      "y": 50,
+      "w": 100,
+      "h": 100,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "vignette": {
+      "x": 50,
+      "y": 50,
+      "w": 100,
+      "h": 100,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "spotlight": {
+      "x": 50,
+      "y": 50,
+      "w": 100,
+      "h": 100,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "starfield": {
+      "x": 50,
+      "y": 50,
+      "w": 100,
+      "h": 100,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "poptext": {
+      "x": 50,
+      "y": 50,
+      "w": 86,
+      "h": 28,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "bouncetext": {
+      "x": 50,
+      "y": 50,
+      "w": 80,
+      "h": 26,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "glitchtext": {
+      "x": 50,
+      "y": 50,
+      "w": 84,
+      "h": 28,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "texthighlight": {
+      "x": 50,
+      "y": 50,
+      "w": 88,
+      "h": 24,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "logoreveal": {
+      "x": 50,
+      "y": 50,
+      "w": 55,
+      "h": 55,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": true
+    },
+    "chaptertitle": {
+      "x": 50,
+      "y": 50,
+      "w": 100,
+      "h": 100,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "alert": {
+      "x": 50,
+      "y": 10,
+      "w": 84,
+      "h": 17,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "milestones": {
+      "x": 50,
+      "y": 52,
+      "w": 88,
+      "h": 30,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "modulecard": {
+      "x": 50,
+      "y": 50,
+      "w": 58,
+      "h": 50,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    },
+    "freeblock": {
+      "x": 50,
+      "y": 50,
+      "w": 84,
+      "h": 52,
+      "rotation": 0,
+      "opacity": 1,
+      "lockAspect": false
+    }
+  },
+  "aiBlockTypes": [
+    "text",
+    "lowerthird",
+    "overlay",
+    "typewriter",
+    "countup",
+    "statbar",
+    "cta",
+    "countdown",
+    "quote",
+    "bulletlist",
+    "steps",
+    "badge",
+    "compare",
+    "pricing",
+    "iconrow",
+    "profile",
+    "barchart",
+    "linechart",
+    "piechart",
+    "donutchart",
+    "areachart",
+    "circularprogress",
+    "progressbars",
+    "alert",
+    "milestones",
+    "modulecard",
+    "colorbg",
+    "custom",
+    "textbox",
+    "sticker",
+    "shape",
+    "freeblock",
+    "noisefx",
+    "filmburn",
+    "vignette",
+    "spotlight",
+    "starfield",
+    "poptext",
+    "bouncetext",
+    "glitchtext",
+    "texthighlight",
+    "logoreveal",
+    "chaptertitle"
+  ],
+  "clipTypes": [
+    {
+      "type": "video",
+      "label": "Vídeo",
+      "icon": "🎬",
+      "description": "Capa principal de vídeo",
+      "defaultDurationFrames": 300,
+      "defaultDurationSec": 10,
+      "supportsTransform": false,
+      "defaultProps": {
+        "src": "",
+        "serverSrc": "",
+        "startAt": 0,
+        "volume": 1,
+        "muted": false,
+        "playbackRate": 1,
+        "maintainPitch": true,
+        "effectBlur": 0,
+        "effectBrightness": 100,
+        "effectContrast": 100,
+        "effectSaturation": 100,
+        "effectVignette": 0,
+        "maskEnabled": false,
+        "maskShape": "ellipse",
+        "maskX": 50,
+        "maskY": 50,
+        "maskW": 80,
+        "maskH": 80,
+        "maskFeather": 0
+      },
+      "fields": [
+        {
+          "key": "startAt",
+          "label": "Recorte inicio (seg)",
+          "type": "number",
+          "group": "main",
+          "hint": "Si el vídeo empieza más tarde en el archivo original",
+          "min": 0,
+          "step": 0.5
+        },
+        {
+          "key": "playbackRate",
+          "label": "Velocidad",
+          "type": "range",
+          "group": "main",
+          "hint": "1 = normal · export con tono natural si «Preservar tono»",
+          "min": 0.25,
+          "max": 4,
+          "step": 0.05
+        },
+        {
+          "key": "maintainPitch",
+          "label": "Preservar tono al acelerar",
+          "type": "boolean",
+          "group": "main",
+          "hint": "Export usa ffmpeg; preview puede variar"
+        },
+        {
+          "key": "volume",
+          "label": "Volumen",
+          "type": "range",
+          "group": "main",
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "effectBlur",
+          "label": "Desenfoque",
+          "type": "range",
+          "group": "style",
+          "hint": "px",
+          "min": 0,
+          "max": 20,
+          "step": 0.5
+        },
+        {
+          "key": "effectBrightness",
+          "label": "Brillo",
+          "type": "range",
+          "group": "style",
+          "hint": "100 = normal",
+          "min": 50,
+          "max": 150,
+          "step": 5
+        },
+        {
+          "key": "effectContrast",
+          "label": "Contraste",
+          "type": "range",
+          "group": "style",
+          "hint": "100 = normal",
+          "min": 50,
+          "max": 150,
+          "step": 5
+        },
+        {
+          "key": "effectSaturation",
+          "label": "Saturación",
+          "type": "range",
+          "group": "style",
+          "hint": "100 = normal",
+          "min": 0,
+          "max": 200,
+          "step": 5
+        },
+        {
+          "key": "effectVignette",
+          "label": "Viñeta",
+          "type": "range",
+          "group": "style",
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "maskEnabled",
+          "label": "Máscara activa",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "maskShape",
+          "label": "Forma",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "rect",
+              "label": "Rect"
+            },
+            {
+              "value": "ellipse",
+              "label": "Elipse"
+            }
+          ]
+        },
+        {
+          "key": "maskX",
+          "label": "Centro X %",
+          "type": "number",
+          "group": "style",
+          "min": 0,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "key": "maskY",
+          "label": "Centro Y %",
+          "type": "number",
+          "group": "style",
+          "min": 0,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "key": "maskW",
+          "label": "Ancho %",
+          "type": "number",
+          "group": "style",
+          "min": 5,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "key": "maskH",
+          "label": "Alto %",
+          "type": "number",
+          "group": "style",
+          "min": 5,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "key": "maskFeather",
+          "label": "Suavizado",
+          "type": "range",
+          "group": "style",
+          "min": 0,
+          "max": 40,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "type": "intro",
+      "label": "Intro de marca",
+      "icon": "🟣",
+      "description": "",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": false,
+      "defaultProps": {
+        "mostrarTagline": true
+      },
+      "fields": [
+        {
+          "key": "mostrarTagline",
+          "label": "Mostrar eslogan",
+          "type": "boolean",
+          "group": "main"
+        }
+      ]
+    },
+    {
+      "type": "outro",
+      "label": "Outro de marca",
+      "icon": "🎯",
+      "description": "",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": false,
+      "defaultProps": {
+        "urlWeb": "",
+        "textoCta": "Suscríbete"
+      },
+      "fields": [
+        {
+          "key": "textoCta",
+          "label": "Texto del botón",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "urlWeb",
+          "label": "Web",
+          "type": "text",
+          "group": "style"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "label": "Título",
+      "icon": "✍️",
+      "description": "",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Tu título aquí",
+        "subtitulo": "",
+        "posicion": "center",
+        "tema": "dark",
+        "fontSizeTitulo": 72,
+        "fontSizeSubtitulo": 28,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "subtitulo",
+          "label": "Subtítulo",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "fontSizeTitulo",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 28,
+          "max": 160,
+          "step": 4
+        },
+        {
+          "key": "fontSizeSubtitulo",
+          "label": "Tamaño subtítulo",
+          "type": "number",
+          "group": "style",
+          "min": 14,
+          "max": 120,
+          "step": 2
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "tema",
+          "label": "Tema",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "dark",
+              "label": "Oscuro"
+            },
+            {
+              "value": "light",
+              "label": "Claro"
+            }
+          ]
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorSubtitulo",
+          "label": "Color subtítulo",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorBarra",
+          "label": "Color barra",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "lowerthird",
+      "label": "Nombre en pantalla",
+      "icon": "👤",
+      "description": "",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "nombre": "Nombre",
+        "cargo": "Cargo o rol",
+        "posicion": "bottom",
+        "tamanioNombre": 26,
+        "fontSizeSecundario": 18,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "nombre",
+          "label": "Nombre",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "cargo",
+          "label": "Cargo / subtítulo",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "tamanioNombre",
+          "label": "Tamaño nombre",
+          "type": "number",
+          "group": "style",
+          "min": 16,
+          "max": 72,
+          "step": 2
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño cargo",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 72,
+          "step": 2
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "colorBarra",
+          "label": "Color barra",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorNombre",
+          "label": "Color nombre",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorCargo",
+          "label": "Color cargo",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "overlay",
+      "label": "Frase destacada",
+      "icon": "💬",
+      "description": "",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "Tu frase aquí",
+        "acento": "",
+        "posicion": "center",
+        "alineacion": "center",
+        "fontSize": 38,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Texto",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "acento",
+          "label": "Palabra en lima",
+          "type": "text",
+          "group": "style",
+          "hint": "Opcional — debe aparecer en el texto"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño texto",
+          "type": "number",
+          "group": "style",
+          "min": 20,
+          "max": 120,
+          "step": 2
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "alineacion",
+          "label": "Alineación texto",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "left",
+              "label": "Izq"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "right",
+              "label": "Der"
+            }
+          ]
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorBorde",
+          "label": "Color borde",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "wordcaptions",
+      "label": "Subtítulos por palabra",
+      "icon": "🔤",
+      "description": "Un solo clip con todas las palabras de un tramo de vídeo: grupos cortos y la palabra que se dice, resaltada.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "maxPalabras": 3,
+        "maxCaracteres": 18,
+        "tamano": 9,
+        "mayusculas": false,
+        "colorTexto": "#FFFFFF",
+        "colorActivo": "#FFD54A",
+        "colorEnfasis": "#5EEAD4",
+        "fondo": "sombra",
+        "resalte": "color",
+        "fontFamily": "figtree"
+      },
+      "fields": [
+        {
+          "key": "maxPalabras",
+          "label": "Palabras por grupo",
+          "type": "range",
+          "group": "main",
+          "hint": "2–4 se lee mejor en formato corto",
+          "min": 1,
+          "max": 6,
+          "step": 1
+        },
+        {
+          "key": "maxCaracteres",
+          "label": "Letras por línea",
+          "type": "range",
+          "group": "main",
+          "hint": "Corta el grupo antes si no cabe",
+          "min": 8,
+          "max": 40,
+          "step": 1
+        },
+        {
+          "key": "tamano",
+          "label": "Tamaño",
+          "type": "range",
+          "group": "style",
+          "hint": "% del ancho de la caja",
+          "min": 4,
+          "max": 16,
+          "step": 0.5
+        },
+        {
+          "key": "mayusculas",
+          "label": "Mayúsculas",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "resalte",
+          "label": "Palabra activa",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "color",
+              "label": "Color"
+            },
+            {
+              "value": "escala",
+              "label": "Golpe"
+            },
+            {
+              "value": "ninguno",
+              "label": "Sin resalte"
+            }
+          ]
+        },
+        {
+          "key": "fondo",
+          "label": "Fondo",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "sombra",
+              "label": "Sombra"
+            },
+            {
+              "value": "caja",
+              "label": "Caja"
+            }
+          ]
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorActivo",
+          "label": "Color palabra activa",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorEnfasis",
+          "label": "Color énfasis",
+          "type": "color",
+          "group": "advanced",
+          "hint": "Palabras marcadas como destacadas"
+        }
+      ]
+    },
+    {
+      "type": "watermark",
+      "label": "Marca de agua",
+      "icon": "©",
+      "description": "Marca de agua fija. Mueve con Transformar.",
+      "defaultDurationFrames": 300,
+      "defaultDurationSec": 10,
+      "supportsTransform": true,
+      "defaultProps": {},
+      "fields": []
+    },
+    {
+      "type": "countup",
+      "label": "Contador",
+      "icon": "📊",
+      "description": "",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "from": 0,
+        "to": 100,
+        "suffix": "%",
+        "prefix": "",
+        "label": "",
+        "decimals": 0,
+        "fontSizeNumero": 120,
+        "fontSizeSecundario": 24,
+        "fontFamily": "figtree",
+        "posicion": "center",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "from",
+          "label": "Desde",
+          "type": "number",
+          "group": "main"
+        },
+        {
+          "key": "to",
+          "label": "Hasta",
+          "type": "number",
+          "group": "main"
+        },
+        {
+          "key": "prefix",
+          "label": "Prefijo",
+          "type": "text",
+          "group": "style",
+          "hint": "Ej: +, €"
+        },
+        {
+          "key": "suffix",
+          "label": "Sufijo",
+          "type": "text",
+          "group": "style",
+          "hint": "Ej: %, €, +"
+        },
+        {
+          "key": "decimals",
+          "label": "Decimales",
+          "type": "number",
+          "group": "style",
+          "min": 0,
+          "max": 4,
+          "step": 1
+        },
+        {
+          "key": "label",
+          "label": "Etiqueta debajo",
+          "type": "text",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSizeNumero",
+          "label": "Tamaño número",
+          "type": "number",
+          "group": "style",
+          "min": 40,
+          "max": 300,
+          "step": 10
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño etiqueta",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 60,
+          "step": 2
+        },
+        {
+          "key": "colorNumero",
+          "label": "Color número",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorLabel",
+          "label": "Color etiqueta",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "typewriter",
+      "label": "Texto máquina",
+      "icon": "⌨️",
+      "description": "",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "text": "Escribe aquí...",
+        "fontSize": 48,
+        "showCursor": true,
+        "velocidad": 30,
+        "fontFamily": "figtree",
+        "posicion": "center",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "velocidad",
+          "label": "Velocidad",
+          "type": "range",
+          "group": "style",
+          "hint": "Caracteres por segundo (aprox.)",
+          "min": 5,
+          "max": 120,
+          "step": 5
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño",
+          "type": "number",
+          "group": "style",
+          "min": 20,
+          "max": 120,
+          "step": 2
+        },
+        {
+          "key": "color",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorCursor",
+          "label": "Color cursor",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "showCursor",
+          "label": "Cursor parpadeante",
+          "type": "boolean",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "transition",
+      "label": "Transición",
+      "icon": "✨",
+      "description": "",
+      "defaultDurationFrames": 20,
+      "defaultDurationSec": 0.6666666666666666,
+      "supportsTransform": false,
+      "defaultProps": {
+        "subtipo": "fade",
+        "color": "#000000"
+      },
+      "fields": [
+        {
+          "key": "subtipo",
+          "label": "Tipo",
+          "type": "chips",
+          "group": "main",
+          "options": [
+            {
+              "value": "fade",
+              "label": "Fundido"
+            },
+            {
+              "value": "glitch",
+              "label": "Glitch"
+            },
+            {
+              "value": "slide",
+              "label": "Deslizar"
+            },
+            {
+              "value": "zoom",
+              "label": "Zoom"
+            },
+            {
+              "value": "blur",
+              "label": "Blur"
+            },
+            {
+              "value": "wipe",
+              "label": "Barrido"
+            },
+            {
+              "value": "pixel",
+              "label": "Píxeles"
+            },
+            {
+              "value": "blinds",
+              "label": "Persianas"
+            },
+            {
+              "value": "clock",
+              "label": "Reloj"
+            },
+            {
+              "value": "iris",
+              "label": "Iris"
+            },
+            {
+              "value": "push",
+              "label": "Empuje"
+            },
+            {
+              "value": "dipblack",
+              "label": "Negro"
+            },
+            {
+              "value": "crossfade",
+              "label": "Disolvencia"
+            },
+            {
+              "value": "slideover",
+              "label": "Deslizar encima"
+            },
+            {
+              "value": "zoomthrough",
+              "label": "Zoom entre planos"
+            }
+          ]
+        },
+        {
+          "key": "color",
+          "label": "Color",
+          "type": "color",
+          "group": "style"
+        }
+      ]
+    },
+    {
+      "type": "audio",
+      "label": "Audio",
+      "icon": "🎵",
+      "description": "",
+      "defaultDurationFrames": 300,
+      "defaultDurationSec": 10,
+      "supportsTransform": false,
+      "defaultProps": {
+        "src": "",
+        "volume": 1,
+        "muted": false,
+        "startAt": 0,
+        "fadeIn": 0,
+        "fadeOut": 0,
+        "rolAudio": "normal",
+        "duckLevel": 0.3
+      },
+      "fields": [
+        {
+          "key": "rolAudio",
+          "label": "Rol",
+          "type": "chips",
+          "group": "main",
+          "hint": "Música fondo baja volumen cuando hay voz",
+          "options": [
+            {
+              "value": "normal",
+              "label": "Normal"
+            },
+            {
+              "value": "voz",
+              "label": "Voz"
+            },
+            {
+              "value": "musica",
+              "label": "Música fondo"
+            },
+            {
+              "value": "efecto",
+              "label": "Efecto"
+            }
+          ]
+        },
+        {
+          "key": "volume",
+          "label": "Volumen",
+          "type": "range",
+          "group": "main",
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "duckLevel",
+          "label": "Ducking (con voz)",
+          "type": "range",
+          "group": "main",
+          "hint": "Volumen relativo de la música cuando hay voz activa",
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "startAt",
+          "label": "Inicio en archivo (seg)",
+          "type": "number",
+          "group": "advanced",
+          "min": 0,
+          "step": 0.5
+        },
+        {
+          "key": "fadeIn",
+          "label": "Fundido entrada (frames)",
+          "type": "number",
+          "group": "advanced",
+          "min": 0
+        },
+        {
+          "key": "fadeOut",
+          "label": "Fundido salida (frames)",
+          "type": "number",
+          "group": "advanced",
+          "min": 0
+        }
+      ]
+    },
+    {
+      "type": "imageoverlay",
+      "label": "Imagen",
+      "icon": "🖼",
+      "description": "Imagen en el transform box. Ken Burns / zoom usan interpolate de Remotion (sin CSS keyframes).",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "src": "",
+        "opacidad": 1,
+        "animacion": "fade",
+        "objectFit": "contain",
+        "kenScale": 1.18,
+        "kenX": -4,
+        "kenY": -3,
+        "effectBlur": 0,
+        "effectBrightness": 100,
+        "effectContrast": 100,
+        "effectSaturation": 100,
+        "effectVignette": 0,
+        "maskEnabled": false,
+        "maskShape": "ellipse",
+        "maskX": 50,
+        "maskY": 50,
+        "maskW": 80,
+        "maskH": 80,
+        "maskFeather": 0,
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "src",
+          "label": "Imagen",
+          "type": "image",
+          "group": "main",
+          "hint": "O arrastra desde Media"
+        },
+        {
+          "key": "opacidad",
+          "label": "Opacidad",
+          "type": "range",
+          "group": "style",
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "objectFit",
+          "label": "Ajuste imagen",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "contain",
+              "label": "Contener"
+            },
+            {
+              "value": "cover",
+              "label": "Cubrir"
+            },
+            {
+              "value": "fill",
+              "label": "Estirar"
+            }
+          ]
+        },
+        {
+          "key": "animacion",
+          "label": "Animación",
+          "type": "chips",
+          "group": "advanced",
+          "options": [
+            {
+              "value": "ninguna",
+              "label": "Ninguna"
+            },
+            {
+              "value": "fade",
+              "label": "Fundido"
+            },
+            {
+              "value": "slide-up",
+              "label": "Subir"
+            },
+            {
+              "value": "kenburns",
+              "label": "Ken Burns"
+            },
+            {
+              "value": "zoom-in",
+              "label": "Zoom in"
+            }
+          ]
+        },
+        {
+          "key": "kenScale",
+          "label": "Ken Burns zoom",
+          "type": "range",
+          "group": "advanced",
+          "hint": "Solo si animación = Ken Burns",
+          "min": 1,
+          "max": 1.5,
+          "step": 0.02
+        },
+        {
+          "key": "kenX",
+          "label": "Ken Burns X %",
+          "type": "number",
+          "group": "advanced",
+          "min": -20,
+          "max": 20,
+          "step": 1
+        },
+        {
+          "key": "kenY",
+          "label": "Ken Burns Y %",
+          "type": "number",
+          "group": "advanced",
+          "min": -20,
+          "max": 20,
+          "step": 1
+        },
+        {
+          "key": "effectBlur",
+          "label": "Desenfoque",
+          "type": "range",
+          "group": "style",
+          "hint": "px",
+          "min": 0,
+          "max": 20,
+          "step": 0.5
+        },
+        {
+          "key": "effectBrightness",
+          "label": "Brillo",
+          "type": "range",
+          "group": "style",
+          "hint": "100 = normal",
+          "min": 50,
+          "max": 150,
+          "step": 5
+        },
+        {
+          "key": "effectContrast",
+          "label": "Contraste",
+          "type": "range",
+          "group": "style",
+          "hint": "100 = normal",
+          "min": 50,
+          "max": 150,
+          "step": 5
+        },
+        {
+          "key": "effectSaturation",
+          "label": "Saturación",
+          "type": "range",
+          "group": "style",
+          "hint": "100 = normal",
+          "min": 0,
+          "max": 200,
+          "step": 5
+        },
+        {
+          "key": "effectVignette",
+          "label": "Viñeta",
+          "type": "range",
+          "group": "style",
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "maskEnabled",
+          "label": "Máscara activa",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "maskShape",
+          "label": "Forma",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "rect",
+              "label": "Rect"
+            },
+            {
+              "value": "ellipse",
+              "label": "Elipse"
+            }
+          ]
+        },
+        {
+          "key": "maskX",
+          "label": "Centro X %",
+          "type": "number",
+          "group": "style",
+          "min": 0,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "key": "maskY",
+          "label": "Centro Y %",
+          "type": "number",
+          "group": "style",
+          "min": 0,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "key": "maskW",
+          "label": "Ancho %",
+          "type": "number",
+          "group": "style",
+          "min": 5,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "key": "maskH",
+          "label": "Alto %",
+          "type": "number",
+          "group": "style",
+          "min": 5,
+          "max": 100,
+          "step": 1
+        },
+        {
+          "key": "maskFeather",
+          "label": "Suavizado",
+          "type": "range",
+          "group": "style",
+          "min": 0,
+          "max": 40,
+          "step": 1
+        }
+      ]
+    },
+    {
+      "type": "colorbg",
+      "label": "Fondo de color",
+      "icon": "🎨",
+      "description": "",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "color": "#0F172A",
+        "color2": "",
+        "angulo": 180,
+        "opacidad": 1
+      },
+      "fields": [
+        {
+          "key": "color",
+          "label": "Color principal",
+          "type": "color",
+          "group": "main"
+        },
+        {
+          "key": "color2",
+          "label": "Segundo color",
+          "type": "color",
+          "group": "style",
+          "hint": "Vacío = color sólido"
+        },
+        {
+          "key": "opacidad",
+          "label": "Opacidad",
+          "type": "range",
+          "group": "style",
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "angulo",
+          "label": "Ángulo gradiente",
+          "type": "number",
+          "group": "advanced",
+          "min": 0,
+          "max": 360
+        }
+      ]
+    },
+    {
+      "type": "custom",
+      "label": "Elemento personalizado",
+      "icon": "✦",
+      "description": "Bloque de texto con estilo libre. Guárdalo en Mis elementos.",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "Tu texto personalizado",
+        "fontSize": 42,
+        "color": "#F8FAFC",
+        "fondo": "rgba(22,22,26,0.85)",
+        "alineacion": "center",
+        "negrita": true,
+        "bordeColor": "#22D3EE",
+        "fontFamily": "figtree",
+        "posicion": "center",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Texto",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño",
+          "type": "number",
+          "group": "style",
+          "min": 16,
+          "max": 120
+        },
+        {
+          "key": "color",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "fondo",
+          "label": "Fondo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "bordeColor",
+          "label": "Borde acento",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "alineacion",
+          "label": "Alineación",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "left",
+              "label": "Izq"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "right",
+              "label": "Der"
+            }
+          ]
+        },
+        {
+          "key": "negrita",
+          "label": "Negrita",
+          "type": "boolean",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "textbox",
+      "label": "Caja de texto",
+      "icon": "📝",
+      "description": "Texto libre con caja, borde y sombra.",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "Escribe aquí…",
+        "fontSize": 48,
+        "color": "#F8FAFC",
+        "colorFondo": "rgba(22,22,26,0.75)",
+        "alineacion": "center",
+        "negrita": false,
+        "cursiva": false,
+        "bordeColor": "#22D3EE",
+        "bordeGrosor": 2,
+        "bordeRadio": 10,
+        "sombra": true,
+        "posicion": "center",
+        "posicionH": "center",
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Texto",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño",
+          "type": "number",
+          "group": "style",
+          "min": 16,
+          "max": 120
+        },
+        {
+          "key": "color",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Fondo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "bordeColor",
+          "label": "Borde",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "bordeGrosor",
+          "label": "Grosor borde",
+          "type": "number",
+          "group": "style",
+          "min": 0,
+          "max": 20,
+          "step": 1
+        },
+        {
+          "key": "bordeRadio",
+          "label": "Radio esquinas",
+          "type": "number",
+          "group": "style",
+          "min": 0,
+          "max": 100,
+          "step": 2
+        },
+        {
+          "key": "alineacion",
+          "label": "Alineación",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "left",
+              "label": "Izq"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "right",
+              "label": "Der"
+            }
+          ]
+        },
+        {
+          "key": "paddingH",
+          "label": "Padding horizontal %",
+          "type": "number",
+          "group": "advanced",
+          "min": 0,
+          "max": 20,
+          "step": 1
+        },
+        {
+          "key": "paddingV",
+          "label": "Padding vertical %",
+          "type": "number",
+          "group": "advanced",
+          "min": 0,
+          "max": 20,
+          "step": 1
+        },
+        {
+          "key": "letterSpacing",
+          "label": "Espaciado letras",
+          "type": "number",
+          "group": "advanced",
+          "min": -0.1,
+          "max": 0.5,
+          "step": 0.05
+        },
+        {
+          "key": "lineHeight",
+          "label": "Altura línea",
+          "type": "number",
+          "group": "advanced",
+          "min": 1,
+          "max": 2.5,
+          "step": 0.1
+        },
+        {
+          "key": "fadeIn",
+          "label": "Fundido entrada/salida",
+          "type": "boolean",
+          "group": "advanced"
+        },
+        {
+          "key": "negrita",
+          "label": "Negrita",
+          "type": "boolean",
+          "group": "advanced"
+        },
+        {
+          "key": "cursiva",
+          "label": "Cursiva",
+          "type": "boolean",
+          "group": "advanced"
+        },
+        {
+          "key": "sombra",
+          "label": "Sombra",
+          "type": "boolean",
+          "group": "advanced"
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "posicionH",
+          "label": "Pos. horizontal",
+          "type": "chips",
+          "group": "advanced",
+          "options": [
+            {
+              "value": "left",
+              "label": "Izq"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "right",
+              "label": "Der"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "shape",
+      "label": "Forma",
+      "icon": "⬛",
+      "description": "",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "tipo": "rectangle",
+        "colorRelleno": "#6366F1",
+        "colorBorde": "transparent",
+        "grosorBorde": 0,
+        "bordeRadio": 12,
+        "opacidad": 0.85,
+        "grosorLinea": 6,
+        "orientacion": "horizontal",
+        "fadeIn": true
+      },
+      "fields": [
+        {
+          "key": "tipo",
+          "label": "Tipo",
+          "type": "chips",
+          "group": "main",
+          "options": [
+            {
+              "value": "rectangle",
+              "label": "Rectángulo"
+            },
+            {
+              "value": "circle",
+              "label": "Círculo"
+            },
+            {
+              "value": "line",
+              "label": "Línea"
+            }
+          ]
+        },
+        {
+          "key": "colorRelleno",
+          "label": "Relleno",
+          "type": "color",
+          "group": "main"
+        },
+        {
+          "key": "opacidad",
+          "label": "Opacidad",
+          "type": "range",
+          "group": "style",
+          "min": 0,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "fadeIn",
+          "label": "Fundido entrada/salida",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "colorBorde",
+          "label": "Borde",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "grosorBorde",
+          "label": "Grosor borde",
+          "type": "number",
+          "group": "style",
+          "min": 0,
+          "max": 20,
+          "step": 1
+        },
+        {
+          "key": "grosorLinea",
+          "label": "Grosor línea",
+          "type": "number",
+          "group": "style",
+          "min": 1,
+          "max": 40,
+          "step": 1
+        },
+        {
+          "key": "bordeRadio",
+          "label": "Radio esquinas",
+          "type": "number",
+          "group": "advanced",
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "orientacion",
+          "label": "Orientación línea",
+          "type": "chips",
+          "group": "advanced",
+          "options": [
+            {
+              "value": "horizontal",
+              "label": "—"
+            },
+            {
+              "value": "vertical",
+              "label": "|"
+            },
+            {
+              "value": "diagonal45",
+              "label": "╱"
+            },
+            {
+              "value": "diagonal135",
+              "label": "╲"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "sticker",
+      "label": "Sticker",
+      "icon": "🚀",
+      "description": "Emoji animado para destacar ideas.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "emoji": "🚀",
+        "escala": 1,
+        "animacion": "bounce",
+        "colorFondo": "transparent",
+        "iconSize": 80,
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "emoji",
+          "label": "Emoji",
+          "type": "chips",
+          "group": "main",
+          "options": [
+            {
+              "value": "🚀",
+              "label": "🚀"
+            },
+            {
+              "value": "✨",
+              "label": "✨"
+            },
+            {
+              "value": "💡",
+              "label": "💡"
+            },
+            {
+              "value": "🔥",
+              "label": "🔥"
+            },
+            {
+              "value": "✅",
+              "label": "✅"
+            },
+            {
+              "value": "⚡",
+              "label": "⚡"
+            },
+            {
+              "value": "🎯",
+              "label": "🎯"
+            },
+            {
+              "value": "💬",
+              "label": "💬"
+            },
+            {
+              "value": "📌",
+              "label": "📌"
+            },
+            {
+              "value": "⭐",
+              "label": "⭐"
+            },
+            {
+              "value": "❤️",
+              "label": "❤️"
+            },
+            {
+              "value": "👏",
+              "label": "👏"
+            }
+          ]
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño emoji",
+          "type": "number",
+          "group": "main",
+          "min": 24,
+          "max": 200,
+          "step": 4
+        },
+        {
+          "key": "escala",
+          "label": "Escala extra",
+          "type": "range",
+          "group": "style",
+          "min": 0.3,
+          "max": 2,
+          "step": 0.1
+        },
+        {
+          "key": "animacion",
+          "label": "Animación",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "bounce",
+              "label": "Rebote"
+            },
+            {
+              "value": "pulse",
+              "label": "Pulso"
+            },
+            {
+              "value": "spin",
+              "label": "Giro"
+            },
+            {
+              "value": "shake",
+              "label": "Vibrar"
+            },
+            {
+              "value": "none",
+              "label": "Ninguna"
+            }
+          ]
+        },
+        {
+          "key": "colorFondo",
+          "label": "Fondo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "bordeRadio",
+          "label": "Radio fondo",
+          "type": "number",
+          "group": "advanced",
+          "min": 0,
+          "max": 100,
+          "step": 4
+        },
+        {
+          "key": "paddingFondo",
+          "label": "Padding fondo",
+          "type": "number",
+          "group": "advanced",
+          "min": 0,
+          "max": 40,
+          "step": 2
+        }
+      ]
+    },
+    {
+      "type": "statbar",
+      "label": "Barra de estadística",
+      "icon": "📈",
+      "description": "Barra de progreso animada con número.",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "label": "Completado",
+        "valor": 75,
+        "maximo": 100,
+        "sufijo": "%",
+        "posicion": "center",
+        "animacion": "fill",
+        "alturaBarra": 14,
+        "fontSize": 22,
+        "fontSizeSecundario": 32,
+        "mostrarPorcentaje": true,
+        "bordeRadio": 8,
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "label",
+          "label": "Etiqueta",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "valor",
+          "label": "Valor",
+          "type": "number",
+          "group": "main",
+          "min": 0,
+          "max": 999,
+          "step": 1
+        },
+        {
+          "key": "maximo",
+          "label": "Máximo",
+          "type": "number",
+          "group": "main",
+          "min": 1,
+          "max": 999
+        },
+        {
+          "key": "sufijo",
+          "label": "Sufijo",
+          "type": "text",
+          "group": "style",
+          "hint": "Ej: %, puntos, km"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño etiqueta",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 48,
+          "step": 2
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño valor",
+          "type": "number",
+          "group": "style",
+          "min": 16,
+          "max": 72,
+          "step": 2
+        },
+        {
+          "key": "alturaBarra",
+          "label": "Grosor barra",
+          "type": "number",
+          "group": "style",
+          "min": 4,
+          "max": 40,
+          "step": 2
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "animacion",
+          "label": "Animación",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "fill",
+              "label": "Rellenar"
+            },
+            {
+              "value": "grow",
+              "label": "Crecer"
+            }
+          ]
+        },
+        {
+          "key": "mostrarPorcentaje",
+          "label": "Mostrar %",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "bordeRadio",
+          "label": "Radio barra",
+          "type": "number",
+          "group": "advanced",
+          "min": 0,
+          "max": 24,
+          "step": 2
+        },
+        {
+          "key": "colorBarra",
+          "label": "Color barra",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "label": "Llamada a la acción",
+      "icon": "🎯",
+      "description": "Overlay de CTA con botón pulsante.",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "¿Quieres saber más?",
+        "subtitulo": "Únete a la escuela",
+        "boton": "Ver ahora →",
+        "emoji": "🚀",
+        "posicion": "bottom",
+        "estilo": "pill",
+        "fontSize": 28,
+        "fontSizeSecundario": 16,
+        "fontSizeBoton": 17,
+        "iconSize": 28,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "subtitulo",
+          "label": "Subtítulo",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "boton",
+          "label": "Texto botón",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "emoji",
+          "label": "Emoji",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 18,
+          "max": 80,
+          "step": 2
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño subtítulo",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 48,
+          "step": 2
+        },
+        {
+          "key": "fontSizeBoton",
+          "label": "Tamaño botón",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 48,
+          "step": 2
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño iconos",
+          "type": "number",
+          "group": "style",
+          "hint": "Emojis, bullets, avatar",
+          "min": 10,
+          "max": 240,
+          "step": 2
+        },
+        {
+          "key": "estilo",
+          "label": "Estilo botón",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "pill",
+              "label": "Pill"
+            },
+            {
+              "value": "rectangle",
+              "label": "Rectángulo"
+            },
+            {
+              "value": "outline",
+              "label": "Outline"
+            }
+          ]
+        },
+        {
+          "key": "colorBoton",
+          "label": "Color botón",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorSubtitulo",
+          "label": "Color subtítulo",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorTextoBoton",
+          "label": "Color texto botón",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "countdown",
+      "label": "Cuenta atrás",
+      "icon": "⏱",
+      "description": "Temporizador de cuenta atrás con círculo SVG.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "desde": 5,
+        "label": "",
+        "mostrarCirculo": true,
+        "fontSize": 140,
+        "fontSizeSecundario": 22,
+        "fontFamily": "figtree",
+        "posicion": "center",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "desde",
+          "label": "Desde (segundos)",
+          "type": "number",
+          "group": "main",
+          "min": 1,
+          "max": 30
+        },
+        {
+          "key": "label",
+          "label": "Texto inferior",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "mostrarCirculo",
+          "label": "Mostrar círculo",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño número",
+          "type": "number",
+          "group": "style",
+          "min": 60,
+          "max": 400,
+          "step": 10
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño etiqueta",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 48,
+          "step": 2
+        },
+        {
+          "key": "colorNumero",
+          "label": "Color número",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorCirculo",
+          "label": "Color círculo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "quote",
+      "label": "Cita con comillas",
+      "icon": "❝",
+      "description": "Bloque de cita elegante con comillas y autor opcional.",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "La formación correcta cambia cómo vendes.",
+        "autor": "",
+        "posicion": "center",
+        "fontSize": 36,
+        "fontSizeSecundario": 18,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Cita",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "autor",
+          "label": "Autor",
+          "type": "text",
+          "group": "main",
+          "hint": "Opcional — aparece al pie"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño cita",
+          "type": "number",
+          "group": "style",
+          "min": 22,
+          "max": 64,
+          "step": 2
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño autor",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 36,
+          "step": 2
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorComillas",
+          "label": "Color comillas",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorBorde",
+          "label": "Color borde",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorAutor",
+          "label": "Color autor",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "bulletlist",
+      "label": "Lista de puntos",
+      "icon": "☑️",
+      "description": "Lista animada. Un punto por línea.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Recuerda",
+        "items": "Primer punto clave\nSegundo punto importante\nTercer takeaway",
+        "posicion": "center",
+        "icono": "✓",
+        "fontSize": 28,
+        "fontSizeSecundario": 28,
+        "iconSize": 28,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "items",
+          "label": "Puntos (uno por línea)",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "icono",
+          "label": "Icono",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "✓",
+              "label": "✓"
+            },
+            {
+              "value": "•",
+              "label": "•"
+            },
+            {
+              "value": "→",
+              "label": "→"
+            },
+            {
+              "value": "★",
+              "label": "★"
+            },
+            {
+              "value": "1",
+              "label": "1"
+            }
+          ]
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño texto",
+          "type": "number",
+          "group": "style",
+          "min": 18,
+          "max": 44,
+          "step": 2
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 18,
+          "max": 56,
+          "step": 2
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño iconos",
+          "type": "number",
+          "group": "style",
+          "hint": "Emojis, bullets, avatar",
+          "min": 10,
+          "max": 240,
+          "step": 2
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorBullet",
+          "label": "Color icono",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "Pasos numerados",
+      "icon": "🔢",
+      "description": "Secuencia 1-2-3 animada. Un paso por línea.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Pasos clave",
+        "items": "Escucha la necesidad\nPresenta la solución\nCierra con confianza",
+        "posicion": "center",
+        "fontSize": 26,
+        "fontSizeSecundario": 28,
+        "iconSize": 36,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "items",
+          "label": "Pasos (uno por línea)",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño texto",
+          "type": "number",
+          "group": "style",
+          "min": 18,
+          "max": 40,
+          "step": 2
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 18,
+          "max": 48,
+          "step": 2
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño iconos",
+          "type": "number",
+          "group": "style",
+          "hint": "Emojis, bullets, avatar",
+          "min": 10,
+          "max": 240,
+          "step": 2
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorNumero",
+          "label": "Color número",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorNumeroFondo",
+          "label": "Fondo número",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "badge",
+      "label": "Etiqueta",
+      "icon": "🏷️",
+      "description": "Etiqueta neón con brillo pulsante para módulos, ofertas o avisos.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "NUEVO",
+        "emoji": "✨",
+        "posicion": "center",
+        "estilo": "outline",
+        "tamano": "md",
+        "fontSize": 16,
+        "iconSize": 20,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Texto",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "emoji",
+          "label": "Emoji",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño texto",
+          "type": "number",
+          "group": "style",
+          "min": 10,
+          "max": 48,
+          "step": 2
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño iconos",
+          "type": "number",
+          "group": "style",
+          "hint": "Emojis, bullets, avatar",
+          "min": 10,
+          "max": 240,
+          "step": 2
+        },
+        {
+          "key": "estilo",
+          "label": "Estilo",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "solid",
+              "label": "Neón sólido"
+            },
+            {
+              "value": "outline",
+              "label": "Neón outline"
+            },
+            {
+              "value": "ghost",
+              "label": "Neón suave"
+            }
+          ]
+        },
+        {
+          "key": "tamano",
+          "label": "Preset tamaño",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "sm",
+              "label": "S"
+            },
+            {
+              "value": "md",
+              "label": "M"
+            },
+            {
+              "value": "lg",
+              "label": "L"
+            }
+          ]
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorBorde",
+          "label": "Color borde",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "label": "Antes / Después",
+      "icon": "⚖️",
+      "description": "Comparativa visual con animación de entrada lateral.",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "etiquetaAntes": "Antes",
+        "etiquetaDespues": "Después",
+        "textoAntes": "Vendes sin método",
+        "textoDespues": "Cierras con confianza",
+        "posicion": "center",
+        "fontSize": 22,
+        "fontSizeSecundario": 12,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "etiquetaAntes",
+          "label": "Etiqueta izquierda",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "textoAntes",
+          "label": "Texto antes",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "etiquetaDespues",
+          "label": "Etiqueta derecha",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "textoDespues",
+          "label": "Texto después",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño cuerpo",
+          "type": "number",
+          "group": "style",
+          "min": 14,
+          "max": 48,
+          "step": 2
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño etiquetas",
+          "type": "number",
+          "group": "style",
+          "min": 10,
+          "max": 24,
+          "step": 1
+        },
+        {
+          "key": "colorAntes",
+          "label": "Color columna antes",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorDespues",
+          "label": "Color columna después",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorVs",
+          "label": "Color VS",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "pricing",
+      "label": "Tarjeta de precio",
+      "icon": "💳",
+      "description": "Precio destacado con lista de beneficios.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Plan Pro",
+        "precio": "497",
+        "periodo": "€",
+        "subtitulo": "Acceso completo al curso",
+        "items": "Acceso completo\nSoporte prioritario\nActualizaciones incluidas",
+        "boton": "Reservar plaza →",
+        "destacado": true,
+        "posicion": "center",
+        "fontSize": 72,
+        "fontSizeSecundario": 28,
+        "fontSizeBoton": 17,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "precio",
+          "label": "Precio",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "periodo",
+          "label": "Moneda / periodo",
+          "type": "text",
+          "group": "main",
+          "hint": "Ej: €, €/mes"
+        },
+        {
+          "key": "subtitulo",
+          "label": "Subtítulo",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "items",
+          "label": "Beneficios (uno por línea)",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "boton",
+          "label": "Texto botón",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "destacado",
+          "label": "Destacado",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño precio",
+          "type": "number",
+          "group": "style",
+          "min": 40,
+          "max": 160,
+          "step": 4
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 16,
+          "max": 56,
+          "step": 2
+        },
+        {
+          "key": "fontSizeBoton",
+          "label": "Tamaño lista/botón",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 36,
+          "step": 2
+        },
+        {
+          "key": "colorPrecio",
+          "label": "Color precio",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorBorde",
+          "label": "Color borde",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorBoton",
+          "label": "Color botón",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "iconrow",
+      "label": "Iconos animados",
+      "icon": "🎨",
+      "description": "Fila de emojis con etiqueta. Formato: emoji|texto (uno por línea).",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Lo que incluye",
+        "items": "🎓|Formación práctica\n🚀|Resultados rápidos\n💡|Mentoría experta\n✅|Certificado",
+        "posicion": "center",
+        "layout": "row",
+        "animacion": "pop",
+        "fontSize": 14,
+        "fontSizeSecundario": 26,
+        "iconSize": 48,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "items",
+          "label": "Iconos (emoji + texto)",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 14,
+          "max": 48,
+          "step": 2
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño etiquetas",
+          "type": "number",
+          "group": "style",
+          "min": 10,
+          "max": 32,
+          "step": 2
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño iconos",
+          "type": "number",
+          "group": "style",
+          "hint": "Emojis, bullets, avatar",
+          "min": 10,
+          "max": 240,
+          "step": 2
+        },
+        {
+          "key": "layout",
+          "label": "Disposición",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "row",
+              "label": "Fila"
+            },
+            {
+              "value": "grid",
+              "label": "Columna"
+            }
+          ]
+        },
+        {
+          "key": "animacion",
+          "label": "Animación",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "pop",
+              "label": "Pop"
+            },
+            {
+              "value": "bounce",
+              "label": "Rebote"
+            },
+            {
+              "value": "pulse",
+              "label": "Pulso"
+            },
+            {
+              "value": "none",
+              "label": "Ninguna"
+            }
+          ]
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "profile",
+      "label": "Tarjeta de perfil",
+      "icon": "🪪",
+      "description": "Foto/avatar con nombre, cargo y bio. URL de imagen opcional.",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "nombre": "María García",
+        "cargo": "Account Executive",
+        "bio": "Especialista en ventas B2B con experiencia en SaaS.",
+        "emoji": "👤",
+        "iniciales": "",
+        "avatarUrl": "",
+        "posicion": "center",
+        "layout": "horizontal",
+        "fontSize": 28,
+        "fontSizeSecundario": 15,
+        "iconSize": 80,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "nombre",
+          "label": "Nombre",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "cargo",
+          "label": "Cargo",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "bio",
+          "label": "Bio",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "avatarUrl",
+          "label": "URL avatar",
+          "type": "text",
+          "group": "main",
+          "hint": "Opcional — si vacío usa emoji/iniciales"
+        },
+        {
+          "key": "emoji",
+          "label": "Emoji avatar",
+          "type": "text",
+          "group": "style"
+        },
+        {
+          "key": "iniciales",
+          "label": "Iniciales",
+          "type": "text",
+          "group": "style",
+          "hint": "Si no hay imagen ni emoji largo"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño nombre",
+          "type": "number",
+          "group": "style",
+          "min": 18,
+          "max": 64,
+          "step": 2
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño cargo/bio",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 32,
+          "step": 2
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño iconos",
+          "type": "number",
+          "group": "style",
+          "hint": "Emojis, bullets, avatar",
+          "min": 10,
+          "max": 240,
+          "step": 2
+        },
+        {
+          "key": "layout",
+          "label": "Disposición",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "horizontal",
+              "label": "Horizontal"
+            },
+            {
+              "value": "vertical",
+              "label": "Vertical"
+            }
+          ]
+        },
+        {
+          "key": "colorNombre",
+          "label": "Color nombre",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorCargo",
+          "label": "Color cargo",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorBio",
+          "label": "Color bio",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorAvatar",
+          "label": "Color avatar",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "barchart",
+      "label": "Gráfico de barras",
+      "icon": "📊",
+      "description": "Barras animadas. Formato: etiqueta|valor o etiqueta|valor|#color (uno por línea).",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Resultados del equipo",
+        "datos": "Enero|45\nFebrero|62\nMarzo|78\nAbril|91",
+        "sufijo": "%",
+        "posicion": "center",
+        "mostrarValores": true,
+        "fontSize": 13,
+        "fontSizeSecundario": 24,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "datos",
+          "label": "Datos",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "sufijo",
+          "label": "Sufijo valores",
+          "type": "text",
+          "group": "style",
+          "hint": "Ej: %, €, k"
+        },
+        {
+          "key": "mostrarValores",
+          "label": "Mostrar valores",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 14,
+          "max": 48,
+          "step": 2
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño etiquetas",
+          "type": "number",
+          "group": "style",
+          "min": 10,
+          "max": 28,
+          "step": 1
+        },
+        {
+          "key": "colorBarras",
+          "label": "Color barras",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color etiquetas",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "linechart",
+      "label": "Gráfico de líneas",
+      "icon": "📈",
+      "description": "Línea animada. Formato: etiqueta|valor por línea.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Evolución mensual",
+        "datos": "Ene|25\nFeb|40\nMar|35\nAbr|55\nMay|50\nJun|70\nJul|65\nAgo|80",
+        "sufijo": "",
+        "mostrarPuntos": true,
+        "posicion": "center",
+        "fontSize": 11,
+        "fontSizeSecundario": 24,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "datos",
+          "label": "Datos",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "sufijo",
+          "label": "Sufijo",
+          "type": "text",
+          "group": "style"
+        },
+        {
+          "key": "mostrarPuntos",
+          "label": "Mostrar puntos",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "colorLinea",
+          "label": "Color línea",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "piechart",
+      "label": "Gráfico circular",
+      "icon": "🥧",
+      "description": "Sectores animados. Formato: etiqueta|valor por línea.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Distribución",
+        "datos": "Producto A|35\nProducto B|25\nProducto C|20\nProducto D|12\nProducto E|8",
+        "mostrarLeyenda": true,
+        "posicion": "center",
+        "fontSize": 12,
+        "fontSizeSecundario": 24,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "datos",
+          "label": "Datos",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "mostrarLeyenda",
+          "label": "Mostrar leyenda",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "donutchart",
+      "label": "Gráfico donut",
+      "icon": "🍩",
+      "description": "Anillo con métrica central. Formato: etiqueta|valor.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "KPIs del mes",
+        "datos": "Completado|62\nEn curso|23\nPendiente|15",
+        "metricaCentro": "100",
+        "labelCentro": "Total",
+        "posicion": "center",
+        "fontSize": 12,
+        "fontSizeSecundario": 24,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "datos",
+          "label": "Datos",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "metricaCentro",
+          "label": "Métrica centro",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "labelCentro",
+          "label": "Label centro",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "colorAnillo",
+          "label": "Color anillo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "areachart",
+      "label": "Gráfico de área",
+      "icon": "📉",
+      "description": "Área con degradado de marca. Formato: etiqueta|valor.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Crecimiento",
+        "datos": "Ene|20\nFeb|32\nMar|28\nAbr|45\nMay|52\nJun|68\nJul|74\nAgo|88",
+        "posicion": "center",
+        "fontSize": 11,
+        "fontSizeSecundario": 24,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "datos",
+          "label": "Datos",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "colorArea",
+          "label": "Color área",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "circularprogress",
+      "label": "Progreso circular",
+      "icon": "⭕",
+      "description": "Anillo de progreso KPI con los colores de marca.",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Completado",
+        "valor": 78,
+        "sufijo": "%",
+        "label": "del objetivo",
+        "posicion": "center",
+        "fontSize": 14,
+        "fontSizeSecundario": 22,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "valor",
+          "label": "Valor (0–100)",
+          "type": "number",
+          "group": "main",
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "sufijo",
+          "label": "Sufijo",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "label",
+          "label": "Label",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "colorAnillo",
+          "label": "Color anillo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTrack",
+          "label": "Color track",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "progressbars",
+      "label": "Barras de progreso",
+      "icon": "📶",
+      "description": "Barras horizontales animadas. Formato: etiqueta|valor.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Habilidades del equipo",
+        "datos": "React|92\nTypeScript|88\nNode.js|76\nDiseño|64\nIA|81",
+        "sufijo": "%",
+        "posicion": "center",
+        "fontSize": 13,
+        "fontSizeSecundario": 24,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "datos",
+          "label": "Datos",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "sufijo",
+          "label": "Sufijo",
+          "type": "text",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "colorBarras",
+          "label": "Color barras",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "noisefx",
+      "label": "Grano de película",
+      "icon": "🎞️",
+      "description": "Overlay de ruido cinematográfico sobre el vídeo.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "intensidad": 0.35
+      },
+      "fields": [
+        {
+          "key": "intensidad",
+          "label": "Intensidad",
+          "type": "range",
+          "group": "main",
+          "min": 0.05,
+          "max": 0.8,
+          "step": 0.05
+        },
+        {
+          "key": "color",
+          "label": "Color grano",
+          "type": "color",
+          "group": "style"
+        }
+      ]
+    },
+    {
+      "type": "filmburn",
+      "label": "Light leak",
+      "icon": "🔥",
+      "description": "Fugas de luz cálidas (ámbar/coral de marca).",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "intensidad": 0.75
+      },
+      "fields": [
+        {
+          "key": "intensidad",
+          "label": "Intensidad",
+          "type": "range",
+          "group": "main",
+          "min": 0.1,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "colorCalido",
+          "label": "Color cálido",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorClaro",
+          "label": "Color claro",
+          "type": "color",
+          "group": "style"
+        }
+      ]
+    },
+    {
+      "type": "vignette",
+      "label": "Viñeta",
+      "icon": "🌑",
+      "description": "Oscurece los bordes con pulso suave.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "intensidad": 0.7,
+        "color": "#2C2B2B"
+      },
+      "fields": [
+        {
+          "key": "intensidad",
+          "label": "Intensidad",
+          "type": "range",
+          "group": "main",
+          "min": 0.2,
+          "max": 1,
+          "step": 0.05
+        },
+        {
+          "key": "color",
+          "label": "Color",
+          "type": "color",
+          "group": "style"
+        }
+      ]
+    },
+    {
+      "type": "spotlight",
+      "label": "Spotlight",
+      "icon": "🔦",
+      "description": "Revela el frame con un círculo que se abre.",
+      "defaultDurationFrames": 60,
+      "defaultDurationSec": 2,
+      "supportsTransform": true,
+      "defaultProps": {
+        "color": "#2C2B2B",
+        "radioFinal": 80
+      },
+      "fields": [
+        {
+          "key": "color",
+          "label": "Color máscara",
+          "type": "color",
+          "group": "main"
+        },
+        {
+          "key": "radioFinal",
+          "label": "Radio final (%)",
+          "type": "number",
+          "group": "main",
+          "min": 40,
+          "max": 120
+        }
+      ]
+    },
+    {
+      "type": "starfield",
+      "label": "Campo de estrellas",
+      "icon": "✨",
+      "description": "Fondo de estrellas en movimiento (intro/outro creativos).",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "colorFondo": "#2C2B2B",
+        "cantidad": 70
+      },
+      "fields": [
+        {
+          "key": "cantidad",
+          "label": "Cantidad",
+          "type": "number",
+          "group": "main",
+          "min": 20,
+          "max": 120
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorEstrellas",
+          "label": "Color estrellas",
+          "type": "color",
+          "group": "style"
+        }
+      ]
+    },
+    {
+      "type": "poptext",
+      "label": "Texto pop",
+      "icon": "💥",
+      "description": "Letras con spring pop (Remotion). Ideal para moments punch.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "¡BINGO!",
+        "multicolor": true,
+        "posicion": "center",
+        "fontSize": 72,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Texto",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "multicolor",
+          "label": "Multicolor marca",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "color",
+          "label": "Color (si no multi)",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño",
+          "type": "number",
+          "group": "style",
+          "min": 24,
+          "max": 120,
+          "step": 2
+        }
+      ]
+    },
+    {
+      "type": "bouncetext",
+      "label": "Texto bounce",
+      "icon": "🏀",
+      "description": "Entrada con bounce spring.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "Crecemos juntos",
+        "posicion": "center",
+        "fontSize": 56,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Texto",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "color",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño",
+          "type": "number",
+          "group": "style",
+          "min": 20,
+          "max": 96,
+          "step": 2
+        }
+      ]
+    },
+    {
+      "type": "glitchtext",
+      "label": "Texto glitch",
+      "icon": "📺",
+      "description": "RGB split con decay frame-driven.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "IMPACTO",
+        "intensidad": 1,
+        "posicion": "center",
+        "fontSize": 64,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Texto",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "intensidad",
+          "label": "Intensidad",
+          "type": "range",
+          "group": "main",
+          "min": 0.2,
+          "max": 2,
+          "step": 0.1
+        },
+        {
+          "key": "color",
+          "label": "Color",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño",
+          "type": "number",
+          "group": "style",
+          "min": 24,
+          "max": 120,
+          "step": 2
+        }
+      ]
+    },
+    {
+      "type": "texthighlight",
+      "label": "Texto resaltado",
+      "icon": "🖍",
+      "description": "Resalta una palabra con wipe spring (patrón Remotion).",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "Esto es tu marca",
+        "palabra": "marca",
+        "posicion": "center",
+        "fontSize": 48,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Texto completo",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "palabra",
+          "label": "Palabra a resaltar",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "color",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorResalte",
+          "label": "Color resalte",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño",
+          "type": "number",
+          "group": "style",
+          "min": 20,
+          "max": 96,
+          "step": 2
+        }
+      ]
+    },
+    {
+      "type": "logoreveal",
+      "label": "Logo reveal",
+      "icon": "🟣",
+      "description": "Reveal del logo de tu marca (o imagen custom). Estilos: fade, bounce, glitch, spin.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "nombre": "",
+        "estilo": "fade",
+        "mostrarNombre": true,
+        "colorFondo": "#2C2B2B",
+        "posicion": "center",
+        "fontSize": 28,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "src",
+          "label": "Logo (vacío = logo de marca)",
+          "type": "image",
+          "group": "main"
+        },
+        {
+          "key": "nombre",
+          "label": "Nombre",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "estilo",
+          "label": "Estilo",
+          "type": "chips",
+          "group": "main",
+          "options": [
+            {
+              "value": "fade",
+              "label": "Fade"
+            },
+            {
+              "value": "bounce",
+              "label": "Bounce"
+            },
+            {
+              "value": "glitch",
+              "label": "Glitch"
+            },
+            {
+              "value": "spin",
+              "label": "Spin"
+            }
+          ]
+        },
+        {
+          "key": "mostrarNombre",
+          "label": "Mostrar nombre",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "chaptertitle",
+      "label": "Título de capítulo",
+      "icon": "📖",
+      "description": "Separador de sección con número grande y líneas de marca.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "capitulo": "01",
+        "titulo": "El método",
+        "subtitulo": "Capítulo",
+        "colorFondo": "#2C2B2B",
+        "fullBleed": true,
+        "fontSize": 42,
+        "fontSizeSecundario": 18,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "capitulo",
+          "label": "Número / código",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "subtitulo",
+          "label": "Label superior",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "fullBleed",
+          "label": "Pantalla completa",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color label",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 24,
+          "max": 72,
+          "step": 2
+        }
+      ]
+    },
+    {
+      "type": "alert",
+      "label": "Banner aviso",
+      "icon": "📢",
+      "description": "Banner informativo, éxito, aviso o urgente.",
+      "defaultDurationFrames": 90,
+      "defaultDurationSec": 3,
+      "supportsTransform": true,
+      "defaultProps": {
+        "texto": "Recuerda aplicar la técnica en tu próxima llamada",
+        "subtitulo": "",
+        "tipo": "info",
+        "emoji": "",
+        "posicion": "top",
+        "ancho": "full",
+        "fontSize": 17,
+        "fontSizeSecundario": 13,
+        "iconSize": 26,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Mensaje",
+          "type": "textarea",
+          "group": "main"
+        },
+        {
+          "key": "subtitulo",
+          "label": "Subtítulo",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "tipo",
+          "label": "Tipo",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "info",
+              "label": "Info"
+            },
+            {
+              "value": "success",
+              "label": "Éxito"
+            },
+            {
+              "value": "warning",
+              "label": "Aviso"
+            },
+            {
+              "value": "error",
+              "label": "Urgente"
+            }
+          ]
+        },
+        {
+          "key": "emoji",
+          "label": "Emoji",
+          "type": "text",
+          "group": "style",
+          "hint": "Vacío = emoji del tipo"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño mensaje",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 36,
+          "step": 1
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño subtítulo",
+          "type": "number",
+          "group": "style",
+          "min": 10,
+          "max": 24,
+          "step": 1
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño iconos",
+          "type": "number",
+          "group": "style",
+          "hint": "Emojis, bullets, avatar",
+          "min": 10,
+          "max": 240,
+          "step": 2
+        },
+        {
+          "key": "ancho",
+          "label": "Ancho",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "compact",
+              "label": "Compacto"
+            },
+            {
+              "value": "full",
+              "label": "Ancho"
+            }
+          ]
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorBorde",
+          "label": "Color borde",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "milestones",
+      "label": "Timeline de hitos",
+      "icon": "🗺️",
+      "description": "Línea de tiempo horizontal. Formato: nombre|subtítulo (uno por línea).",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "titulo": "Tu recorrido",
+        "hitos": "Inicio|Bienvenida\nFundamentos|Técnicas base\nPráctica|Casos reales\nCertificación|Examen",
+        "activo": 2,
+        "posicion": "center",
+        "fontSize": 13,
+        "fontSizeSecundario": 22,
+        "iconSize": 28,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "hitos",
+          "label": "Hitos",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "activo",
+          "label": "Hito activo (nº)",
+          "type": "number",
+          "group": "main",
+          "hint": "Qué paso está resaltado",
+          "min": 1,
+          "max": 10,
+          "step": 1
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 14,
+          "max": 40,
+          "step": 2
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño hitos",
+          "type": "number",
+          "group": "style",
+          "min": 10,
+          "max": 28,
+          "step": 1
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño iconos",
+          "type": "number",
+          "group": "style",
+          "hint": "Emojis, bullets, avatar",
+          "min": 10,
+          "max": 240,
+          "step": 2
+        },
+        {
+          "key": "colorActivo",
+          "label": "Color activo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorInactivo",
+          "label": "Color inactivo",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorLinea",
+          "label": "Color línea",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorTexto",
+          "label": "Color texto hitos",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "modulecard",
+      "label": "Tarjeta de módulo",
+      "icon": "📚",
+      "description": "Módulo con barra de progreso del curso y lista de contenidos.",
+      "defaultDurationFrames": 150,
+      "defaultDurationSec": 5,
+      "supportsTransform": true,
+      "defaultProps": {
+        "numero": 3,
+        "totalModulos": 8,
+        "titulo": "Técnicas de cierre",
+        "subtitulo": "Módulo del programa",
+        "progreso": 38,
+        "items": "Objeciones frecuentes\nScripts de cierre\nRole-play guiado",
+        "emoji": "📚",
+        "mostrarLista": true,
+        "posicion": "center",
+        "fontSize": 32,
+        "fontSizeSecundario": 14,
+        "iconSize": 44,
+        "fontFamily": "figtree",
+        "escalaTipografia": 1
+      },
+      "fields": [
+        {
+          "key": "numero",
+          "label": "Nº módulo",
+          "type": "number",
+          "group": "main",
+          "min": 1,
+          "max": 99
+        },
+        {
+          "key": "totalModulos",
+          "label": "Total módulos",
+          "type": "number",
+          "group": "main",
+          "min": 1,
+          "max": 99
+        },
+        {
+          "key": "titulo",
+          "label": "Título",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "subtitulo",
+          "label": "Subtítulo",
+          "type": "text",
+          "group": "main"
+        },
+        {
+          "key": "progreso",
+          "label": "Progreso curso (%)",
+          "type": "number",
+          "group": "main",
+          "min": 0,
+          "max": 100
+        },
+        {
+          "key": "items",
+          "label": "Contenidos (uno por línea)",
+          "type": "rows",
+          "group": "main"
+        },
+        {
+          "key": "emoji",
+          "label": "Emoji",
+          "type": "text",
+          "group": "style"
+        },
+        {
+          "key": "mostrarLista",
+          "label": "Mostrar lista",
+          "type": "boolean",
+          "group": "style"
+        },
+        {
+          "key": "escalaTipografia",
+          "label": "Escala global",
+          "type": "range",
+          "group": "style",
+          "hint": "Multiplica texto e iconos dentro del bloque",
+          "min": 0.4,
+          "max": 3,
+          "step": 0.05
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "posicion",
+          "label": "Alineación vertical",
+          "type": "chips",
+          "group": "style",
+          "hint": "Posición del contenido dentro del cuadro del canvas",
+          "options": [
+            {
+              "value": "top",
+              "label": "Arriba"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "bottom",
+              "label": "Abajo"
+            }
+          ]
+        },
+        {
+          "key": "fontSize",
+          "label": "Tamaño título",
+          "type": "number",
+          "group": "style",
+          "min": 18,
+          "max": 64,
+          "step": 2
+        },
+        {
+          "key": "fontSizeSecundario",
+          "label": "Tamaño cuerpo",
+          "type": "number",
+          "group": "style",
+          "min": 12,
+          "max": 32,
+          "step": 2
+        },
+        {
+          "key": "iconSize",
+          "label": "Tamaño iconos",
+          "type": "number",
+          "group": "style",
+          "hint": "Emojis, bullets, avatar",
+          "min": 10,
+          "max": 240,
+          "step": 2
+        },
+        {
+          "key": "colorProgreso",
+          "label": "Color progreso",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorNumero",
+          "label": "Color fondo emoji",
+          "type": "color",
+          "group": "style"
+        },
+        {
+          "key": "colorTitulo",
+          "label": "Color título",
+          "type": "color",
+          "group": "advanced"
+        },
+        {
+          "key": "colorFondo",
+          "label": "Color fondo",
+          "type": "color",
+          "group": "advanced"
+        }
+      ]
+    },
+    {
+      "type": "freeblock",
+      "label": "Diseño libre",
+      "icon": "🧩",
+      "description": "Texto, HTML y CSS personalizables.",
+      "defaultDurationFrames": 120,
+      "defaultDurationSec": 4,
+      "supportsTransform": true,
+      "defaultProps": {
+        "html": "",
+        "css": "",
+        "texto": "",
+        "alineacion": "center",
+        "animacion": "fade-up",
+        "customCss": "",
+        "fontFamily": "figtree"
+      },
+      "fields": [
+        {
+          "key": "texto",
+          "label": "Texto visible",
+          "type": "textarea",
+          "group": "main",
+          "hint": "Modo rápido — se usa si no hay HTML"
+        },
+        {
+          "key": "html",
+          "label": "Estructura (HTML)",
+          "type": "textarea",
+          "group": "main",
+          "hint": "Markup con clases propias"
+        },
+        {
+          "key": "css",
+          "label": "Estilos (CSS)",
+          "type": "textarea",
+          "group": "main",
+          "hint": "Estilos libres: .card { … }"
+        },
+        {
+          "key": "fontFamily",
+          "label": "Fuente",
+          "type": "select",
+          "group": "style",
+          "hint": "Figtree es la fuente por defecto",
+          "options": [
+            {
+              "value": "figtree",
+              "label": "Figtree (marca)"
+            },
+            {
+              "value": "inter",
+              "label": "Inter"
+            },
+            {
+              "value": "poppins",
+              "label": "Poppins"
+            },
+            {
+              "value": "roboto",
+              "label": "Roboto"
+            },
+            {
+              "value": "open-sans",
+              "label": "Open Sans"
+            },
+            {
+              "value": "montserrat",
+              "label": "Montserrat"
+            },
+            {
+              "value": "lora",
+              "label": "Lora"
+            },
+            {
+              "value": "hanken-grotesk",
+              "label": "Hanken Grotesk"
+            }
+          ]
+        },
+        {
+          "key": "alineacion",
+          "label": "Alineación",
+          "type": "chips",
+          "group": "style",
+          "options": [
+            {
+              "value": "left",
+              "label": "Izq"
+            },
+            {
+              "value": "center",
+              "label": "Centro"
+            },
+            {
+              "value": "right",
+              "label": "Der"
+            }
+          ]
+        },
+        {
+          "key": "animacion",
+          "label": "Entrada",
+          "type": "chips",
+          "group": "style",
+          "hint": "Animación de aparición (sin efecto si el diseño tiene capas animadas)",
+          "options": [
+            {
+              "value": "fade-up",
+              "label": "Subida"
+            },
+            {
+              "value": "fade",
+              "label": "Fundido"
+            },
+            {
+              "value": "scale-in",
+              "label": "Escala"
+            },
+            {
+              "value": "pop",
+              "label": "Pop"
+            },
+            {
+              "value": "slide-right",
+              "label": "Desde izq."
+            },
+            {
+              "value": "slide-left",
+              "label": "Desde der."
+            },
+            {
+              "value": "fade-down",
+              "label": "Bajada"
+            },
+            {
+              "value": "none",
+              "label": "Ninguna"
+            }
+          ]
+        },
+        {
+          "key": "sinMargen",
+          "label": "Sin margen interior",
+          "type": "boolean",
+          "group": "style",
+          "hint": "El diseño llega hasta el borde de la caja: fondos y escenas a pantalla completa"
+        },
+        {
+          "key": "customCss",
+          "label": "CSS extra",
+          "type": "textarea",
+          "group": "advanced",
+          "hint": "Capa adicional sobre el bloque"
+        }
+      ]
+    }
+  ]
+}
